@@ -1,4 +1,3 @@
-# Deprecation of `hass_functions`
 Hi everyone,
 
 To prepare for the addition of absolutely amazing features related to time-travel, worked on by @lifeisafractal, we are deprecating the direct use of `hass_functions` in favor of accessing them via `HassMocks`.
